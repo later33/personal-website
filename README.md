@@ -24,6 +24,22 @@ streamlit run app.py
 
 启动后在浏览器打开终端输出中的地址（通常是 `http://localhost:8501`）。
 
+## Windows 双击启动
+
+- 直接双击项目根目录下的 `run.bat`
+- 或在 PowerShell / CMD 中执行：
+
+```bat
+run.bat
+```
+
+脚本会自动：
+
+1. 检测 `py` 或 `python`
+2. 安装依赖（`pip install -r requirements.txt`）
+3. 启动应用（`streamlit run app.py`）
+
+
 ## 数据文件
 
 交易数据默认保存在：
